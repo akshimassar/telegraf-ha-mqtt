@@ -1,3 +1,7 @@
+// Copied from github.com/influxdata/telegraf, plugins/outputs/mqtt/homie.go
+// at commit 5ceff0a092d0ee1f8cc6f0e74e10805af29f3244.
+// MIT License, see LICENSE-telegraf.
+
 package mqtt
 
 import (
